@@ -1,0 +1,6 @@
+{
+  "name": "HexSplit Lab",
+  "description": "APK fault-injection and binary corruption studio with a built-in Parallel Space multi-tab sandbox manager.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -1,0 +1,16 @@
+<resources>
+    <string name="app_name">HexSplit Lab</string>
+    <string name="tab_workspace_title">Parallel Space</string>
+    <string name="tab_corrupter_title">APK Corrupter</string>
+    <string name="tab_inspector_title">Hex &amp; Entries</string>
+    <string name="action_import_apk">Import APK</string>
+    <string name="action_load_sample">Load Self APK</string>
+    <string name="action_corrupt_apk">Corrupt APK</string>
+    <string name="action_export_apk">Export APK</string>
+    <string name="action_open_menu">Open Parallel Menu</string>
+    <string name="action_new_tab">New Tab</string>
+    <string name="action_clone_tab">Clone Tab</string>
+    <string name="action_close_tab">Close Tab</string>
+    <string name="action_compare_tabs">Compare Tabs</string>
+    <string name="action_restore_clean">Restore Clean</string>
+</resources>
